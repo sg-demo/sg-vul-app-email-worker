@@ -1,0 +1,4 @@
+image:
+  repository: registry.sg-vul-app.example/email-worker
+  tag: "1.5.1"
+replicaCount: 2
